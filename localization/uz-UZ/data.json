@@ -843,7 +843,7 @@
             },
             "number_recommended_channels": {
                 "name": "Tavsiya etilgan kanallar soni",
-                "hint": "(\"Similar channels\" in global search and specific channels)",
+                "hint": "(Global qidiruvda va maxsus kanallarda \"O'xshash kanallar\")",
                 "text": "10 tagacha",
                 "text_premium": "100 tagacha"
             }
@@ -920,8 +920,8 @@
             },
             "media_attachments": {
                 "name": "Media biriktiruv",
-                "hint": "in articles",
-                "text": "Only external links; uploads were disabled"
+                "hint": "maqolalarda",
+                "text": "Faqat tashqi havolalar; yuklashlar o'chirib qo'yilgan"
             }
         }
     },
@@ -944,19 +944,19 @@
                 "text": "ear bir tomon 2560 piksel yoki undan kichik bo‘lishi kerak, aks holda rasm kichraytiriladi va eng katta tomoni 2560 piksel bilan cheklanadi"
             },
             "parallel_download_small_files": {
-                "name": "Parallel download for small files",
-                "hint": "(less than 20 MB)",
+                "name": "Kichik fayllar uchun parallel yuklab olish",
+                "hint": "(20 MB dan kam)",
                 "text": "taxminan 5 tagacha fayl"
             },
             "parallel_download_big_files": {
-                "name": "Parallel download for big files",
+                "name": "Katta fayllar uchun parallel yuklab olish",
                 "hint": "(20 MB dan ortiq)",
                 "text": "taxminan 2 tagacha fayl"
             }
         }
     },
     "checklists": {
-        "name": "Checklists (To Do)",
+        "name": "Tekshirish ro'yxatlari (bajarilishi kerak bo'lgan ishlar)",
         "items": {
             "max_number_items_list": {
                 "name": "Tekshirish ro'yxatidagi elementlar soni",
@@ -980,7 +980,7 @@
                 "text": "7 kun"
             },
             "maximum_gifttostars_exchange_term": {
-                "name": "Cooldown before gift can be converted into stars from new session",
+                "name": "Sovg'adan oldingi sovutish yangi sessiyadan yulduzlarga aylantirilishi mumkin",
                 "text": "7 kun"
             },
             "minimum_term_stars_ownership_withdraw": {

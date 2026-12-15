@@ -1127,97 +1127,97 @@
                 "text": "kamida 5 daraja"
             },
             "level_set_channel_background_icon": {
-                "name": "Channel level to customize message accent color and emoji",
-                "text": "at least level 4"
+                "name": "Kanal darajasida xabar aksenti rangi va emojisini sozlash",
+                "text": "kamida 4 daraja"
             },
             "level_customize_profile_background_color_emoji": {
-                "name": "Channel level to customize profile background color and emoji",
-                "text": "at least level 7"
+                "name": "Profil fon rangi va emojisini sozlash uchun kanal darajasi",
+                "text": "kamida 7 daraja"
             },
             "level_set_emoji_status": {
-                "name": "Channel level to set emoji status",
-                "hint": "(only from official emoji sets)",
-                "text": "at least level 8"
+                "name": "Emoji holatini sozlash uchun kanal darajasi",
+                "hint": "(faqat rasmiy emoji to'plamlaridan)",
+                "text": "kamida 8 daraja"
             },
             "level_set_chat_wallpaper": {
-                "name": "Channel level to set one of the predefined chat themes",
-                "text": "at least level 9"
+                "name": "Oldindan belgilangan chat mavzularidan birini o'rnatish uchun kanal darajasi",
+                "text": "kamida 9 daraja"
             },
             "level_set_custom_chat_wallpaper": {
-                "name": "Channel level to set a custom chat wallpaper",
-                "text": "at least level 10"
+                "name": "Maxsus chat fon rasmini o'rnatish uchun kanal darajasi",
+                "text": "kamida 10 daraja"
             },
             "level_activate_speech_transcriptions": {
-                "name": "Level to activate speech transcriptions",
-                "hint": "for users without Premium",
-                "text": "at least level 6"
+                "name": "Nutq transkripsiyalarini faollashtirish darajasi",
+                "hint": "premiumsiz foydalanuvchilar uchun",
+                "text": "kamida 6 daraja"
             },
             "level_set_grouppromoted_emoji": {
-                "name": "Level to set group-promoted emoji",
-                "text": "at least level 4"
+                "name": "Guruh tomonidan targ'ib qilinadigan emojilarni o'rnatish darajasi",
+                "text": "kamida 4 daraja"
             },
             "group_level_customize_profile_background_color_emoji": {
-                "name": "Group level to customize profile background color and emoji",
-                "text": "at least level 5"
+                "name": "Profil fon rangi va emojisini sozlash uchun guruh darajasi",
+                "text": "kamida 5 daraja"
             },
             "group_level_set_emoji_status": {
-                "name": "Group level to set emoji status",
-                "hint": "(only from official emoji sets)",
-                "text": "at least level 8"
+                "name": "Emoji holatini sozlash uchun guruh darajasi",
+                "hint": "(faqat rasmiy emoji to'plamlaridan)",
+                "text": "kamida 8 daraja"
             },
             "chat_level_set_one_predefined_chat_themes": {
-                "name": "Chat level to set one of the predefined chat themes",
-                "text": "at least level 9"
+                "name": "Oldindan belgilangan chat mavzularidan birini o'rnatish uchun chat darajasi",
+                "text": "kamida 9 daraja"
             },
             "chat_level_set_custom_chat_wallpaper": {
-                "name": "Chat level to set a custom chat wallpaper",
-                "text": "at least level 10"
+                "name": "Maxsus chat fon rasmini o'rnatish uchun chat darajasi",
+                "text": "kamida 10 daraja"
             },
             "channel_level_disable_ads": {
-                "name": "Channel level to disable ads",
-                "text": "at least level 50"
+                "name": "Reklamalarni o'chirish uchun kanal darajasi",
+                "text": "kamida 50 daraja"
             },
             "channel_level_activate_channelwide_automatic_translation": {
-                "name": "Channel level to activate channel-wide automatic translation",
-                "hint": "for users without Premium",
-                "text": "at least level 3"
+                "name": "Kanal bo'ylab avtomatik tarjimani faollashtirish uchun kanal darajasi",
+                "hint": "premiumsiz foydalanuvchilar uchun",
+                "text": "kamida 3 daraja"
             }
         }
     },
     "ai_editor": {
-        "name": "AI Editor",
+        "name": "AI muharriri",
         "items": {
             "maximum_style_numbers": {
-                "name": "Maximum style numbers",
-                "hint": "In AI Editor",
+                "name": "Maksimal uslub raqamlari",
+                "hint": "AI muharririda",
                 "text": "20"
             },
             "style_title_length": {
-                "name": "Style title length",
-                "text": "12 characters"
+                "name": "Sarlavha uzunligi uslubi",
+                "text": "12 ta belgi"
             }
         }
     },
     "articles": {
-        "name": "Articles",
+        "name": "Maqolalar",
         "items": {
             "length": {
-                "name": "Length",
-                "text": "32,768 UTF-8 characters"
+                "name": "Uzunlik",
+                "text": "32,768 ta UTF-8 belgi"
             },
             "blocks": {
-                "name": "Blocks",
-                "hint": "(nested blocks, list items, ordered list items, table rows, quotation blocks, and details blocks, and so on)",
+                "name": "Bloklar",
+                "hint": "(ichki bloklar, ro'yxat elementlari, tartiblangan ro'yxat elementlari, jadval qatorlari, iqtibos bloklari va tafsilotlar bloklari va boshqalar)",
                 "text": "500"
             },
             "nested_formatting_levels": {
-                "name": "Nested formatting levels",
-                "hint": "(for lists)",
+                "name": "Ichki formatlash darajalari",
+                "hint": "(ro'yxatlar uchun)",
                 "text": "16"
             },
             "media": {
                 "name": "Media",
-                "hint": "images, videos, audio files",
+                "hint": "rasmlar, videolar, audio fayllar",
                 "text": "50"
             },
             "columns_table": {

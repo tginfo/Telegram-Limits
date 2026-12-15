@@ -984,9 +984,9 @@
                 "text": "7 kun"
             },
             "minimum_term_stars_ownership_withdraw": {
-                "name": "Cooldown before gift can be transferred to another user",
+                "name": "Sovg'adan oldin sovutish vaqti boshqa foydalanuvchiga o'tkazilishi mumkin",
                 "text": "21 kun",
-                "hint": "if gift was bought with stars which were bought with fiat currency"
+                "hint": "agar sovg'a fiat valyutasi bilan sotib olingan yulduzlar bilan sotib olingan bo'lsa"
             },
             "length_message_attached_gift": {
                 "name": "Sovg'aga biriktirilgan xabar uzunligi",
@@ -1005,20 +1005,20 @@
                 "text": "500 tagacha sovg'a"
             },
             "resale_price_collectible_gifts": {
-                "name": "Resale price for collectible gifts",
-                "hint": "in stars",
-                "text": "from 125 to 100,000 stars"
+                "name": "Kolleksiya sovg'alarini qayta sotish narxi",
+                "hint": "yulduzlarda",
+                "text": "125 dan 100 000 gacha yulduzlar"
             },
             "minimum_gift_upgrade_price": {
                 "name": "Sovg‘ani yuqori darajaga ko‘tarishning minimal narxi",
-                "text": "20% of gift price"
+                "text": "Sovg'a narxining 20%"
             },
             "paid_reaction_transaction_amount": {
-                "name": "Paid reaction transaction amount",
+                "name": "To'langan reaksiya tranzaksiya miqdori",
                 "text": "1 dan 10,000 tagacha yulduz"
             },
             "price_paid_media_post": {
-                "name": "Price for paid media in a post",
+                "name": "Postdagi pullik media uchun narx",
                 "text": "1 dan 25,000 tagacha yulduz"
             },
             "minimum_stars_amount_withdraw": {
@@ -1027,104 +1027,104 @@
             },
             "price_paid_message": {
                 "name": "Shaxsiyda pullik xabar uchun narx",
-                "text": "from 1 to 35,000 stars"
+                "text": "1 dan 35 000 gacha yulduzlar"
             },
             "price_suggested_channel_message": {
-                "name": "Price for a suggested channel message",
-                "text": "Free, or from 2 to 35,000 stars"
+                "name": "Tavsiya etilgan kanal xabari narxi",
+                "text": "Bepul yoki 2 dan 35 000 gacha yulduzcha"
             },
             "number_stars_that_can_be_withdrawn_chats_channels": {
-                "name": "Number of stars that can be withdrawn in chats and channels",
+                "name": "Chatlar va kanallarda olib tashlanishi mumkin bo'lgan yulduzlar soni",
                 "text": "1,000 yulduzdan 25,000,000 yulduzgacha"
             },
             "allowed_payouts_affiliate_programs": {
-                "name": "Allowed revenue share percentages in affiliate programs",
-                "hint": "per referred user",
+                "name": "Hamkorlik dasturlarida ruxsat etilgan daromad ulushi foizlari",
+                "hint": "har bir yo'naltirilgan foydalanuvchi uchun",
                 "text": "0.1% dan 80% gacha"
             },
             "resale_price_collectible_gifts_ton": {
-                "name": "Resale price for collectible gifts",
-                "hint": "in GRAM",
-                "text": "from 7 GRAM to 100,000 GRAM"
+                "name": "Kolleksiya sovg'alarini qayta sotish narxi",
+                "hint": "gRAM da",
+                "text": "7 grammdan 100 000 grammgacha"
             },
             "guaranteed_duration_paid_message": {
-                "name": "Minimal guaranteed duration of a paid post",
+                "name": "Pullik lavozimning minimal kafolatlangan davomiyligi",
                 "text": "24 soat"
             },
             "paid_post_scheduling_timeframe": {
-                "name": "Paid post scheduling timeframe",
-                "text": "from 5 minutes to 31 days in advance"
+                "name": "Pullik postlarni rejalashtirish muddati",
+                "text": "5 daqiqadan 31 kungacha oldindan"
             },
             "price_paid_post_ton_cryptocurrency": {
-                "name": "Price for a paid post in GRAM cryptocurrency",
-                "text": "from 0.01 GRAM to 10,000 GRAM"
+                "name": "GRAM kriptovalyutasida pullik post narxi",
+                "text": "0.01 GRAM dan 10 000 GRAM gacha"
             },
             "minimal_ton_value_withdrawal_from_account": {
-                "name": "Minimal GRAM value for withdrawal from account",
-                "text": "10 GRAM"
+                "name": "Hisobdan pul yechib olish uchun minimal GRAM qiymati",
+                "text": "10 gramm"
             },
             "cooldown_before_ton_withdrawal": {
-                "name": "Cooldown before GRAM withdrawal",
-                "hint": "via Fragment.com",
-                "text": "2 days"
+                "name": "GRAMni olib tashlashdan oldin sovutish vaqti",
+                "hint": "fragment.com orqali",
+                "text": "2 kun"
             }
         }
     },
     "boosts": {
-        "name": "Boosts",
+        "name": "Kuchaytirgichlar",
         "items": {
             "number_boosts": {
-                "name": "Number of boosts if you bought Premium for yourself",
+                "name": "Agar o'zingiz uchun Premium sotib olgan bo'lsangiz, kuchaytirishlar soni",
                 "hint": "",
-                "text": "see also: https://tginfo.me/boosts-and-channel-stories-en",
-                "text_premium": "4 boosts"
+                "text": "shuningdek qarang: https://tginfo.me/boosts-and-channel-stories-en",
+                "text_premium": "4 ta kuchaytirgich"
             },
             "number_boosts_2": {
-                "name": "Number of boosts if you received Premium as a gift",
+                "name": "Sovg'a sifatida Premium olgan bo'lsangiz, bonuslar soni",
                 "hint": "",
-                "text_premium": "1 boost"
+                "text_premium": "1 ta kuchaytirish"
             },
             "number_boosts_if_you_won_premium_giveaway": {
-                "name": "Number of boosts you get if you won Premium in a giveaway",
-                "text_premium": "giveaway Premium subscriptions give 0 boosts"
+                "name": "Sovrinli o'yinda Premium yutib olganingizda oladigan bonuslar soni",
+                "text_premium": "premium obunalar sovg'a sifatida 0 ta kuchaytirish beradi"
             },
             "boosts_you_get_gifting_somebody_premium": {
-                "name": "Boosts you get for gifting somebody Premium",
-                "text": "you gain 3 additional boosts to what you already got"
+                "name": "Kimgadir sovg'a qilish uchun sizga beriladigan bonuslar Premium",
+                "text": "siz allaqachon olgan narsangizga qo'shimcha 3 ta kuchaytirgich olasiz"
             },
             "boost_transfer_cooldown": {
-                "name": "Boost transfer cooldown",
-                "hint": "if you want to change a channel you boost",
+                "name": "Transferning sovutish vaqtini oshirish",
+                "hint": "agar siz kanalni o'zgartirmoqchi bo'lsangiz, uni kuchaytirasiz",
                 "text_premium": "24 soat"
             },
             "revoking_boosts": {
-                "name": "Revoking boosts",
-                "text": "is not possible, boosts can only be transferred"
+                "name": "Kuchaytirishlarni bekor qilish",
+                "text": "mumkin emas, kuchaytirgichlarni faqat uzatish mumkin"
             },
             "maximum_boosts_number": {
-                "name": "Maximum boosts number on an account",
-                "hint": "(not fully confirmed)",
+                "name": "Hisobdagi maksimal kuchaytirishlar soni",
+                "hint": "(to'liq tasdiqlanmagan)",
                 "text": "103 tagacha kuchaytirish (shaxsiy Premium obunadan 4 ta kuchaytirish + sovg‘a qilingan 33 ta obuna)"
             },
             "number_channels_giveaway": {
-                "name": "Number of channels in a giveaway",
-                "text": "up to 10 channels"
+                "name": "Sovg'adagi kanallar soni",
+                "text": "10 tagacha kanal"
             },
             "number_countries_giveaway": {
-                "name": "Number of countries in a giveaway",
-                "text": "up to 10"
+                "name": "Sovrinli o'yinda qatnashadigan mamlakatlar soni",
+                "text": "10 tagacha"
             },
             "giveaway_duration": {
-                "name": "Giveaway duration",
-                "text": "up to 31 days"
+                "name": "Sovg'a muddati",
+                "text": "31 kungacha"
             },
             "channel_levels": {
-                "name": "Channel levels",
-                "text": "from 1 up to 100"
+                "name": "Kanal darajalari",
+                "text": "1 dan 100 gacha"
             },
             "minimum_level_set_channel_color": {
-                "name": "Level to set channel color",
-                "text": "at least level 5"
+                "name": "Kanal rangini o'rnatish darajasi",
+                "text": "kamida 5 daraja"
             },
             "level_set_channel_background_icon": {
                 "name": "Channel level to customize message accent color and emoji",
@@ -1221,7 +1221,7 @@
                 "text": "50"
             },
             "columns_table": {
-                "name": "Columns in table",
+                "name": "Jadvaldagi ustunlar",
                 "text": "20"
             }
         }
